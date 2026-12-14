@@ -26,17 +26,21 @@ export default function SpotForm({ onAddSpot }) {
     const reader = new FileReader();
     reader.onload = () => {
       if (typeof reader.result !== 'string') return;
-      // Resize image via canvas so localStorage stays fast and reliable across detail page navigation
       const img = new Image();
       img.onload = () => {
-        const maxWidth = 960;
+        const maxWidth = 1400;
         const scale = img.width > maxWidth ? maxWidth / img.width : 1;
         const canvas = document.createElement('canvas');
         canvas.width = Math.round(img.width * scale);
         canvas.height = Math.round(img.height * scale);
         const ctx = canvas.getContext('2d');
+        ctx.imageSmoothingEnabled = true;
+        ctx.imageSmoothingQuality = 'high';
         ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-        const compressed = canvas.toDataURL('image/jpeg', 0.82);
+        const isPng = file.type === 'image/png';
+        const compressed = isPng
+          ? canvas.toDataURL('image/png')
+          : canvas.toDataURL('image/jpeg', 0.92);
         setUploadedPreview(compressed);
         setImageUrl('');
       };
@@ -79,7 +83,7 @@ export default function SpotForm({ onAddSpot }) {
       <div className="form-drawer-head">
         <div>
           <span className="drawer-title">✈️ 새로운 여행지 버킷리스트 추가</span>
-          <span className="drawer-sub">내 사진 파일 업로드 또는 이미지 URL을 넣어 나만의 여행 카드를 만들어 보세요.</span>
+          <span className="drawer-sub">어떤 사이즈·비율의 사진이든 프레임에 맞춰 깔끔하게 채워드립니다.</span>
         </div>
         <button
           type="button"

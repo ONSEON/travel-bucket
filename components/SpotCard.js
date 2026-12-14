@@ -23,12 +23,11 @@ export default function SpotCard({
 
   return (
     <article className={spot.visited ? 'spot-card visited' : 'spot-card'}>
-      <div className="spot-media">
+      <Link href={`/spots/${spot.id}`} className="spot-media">
         {hasValidImage ? (
           <img
             src={spot.image}
             alt={spot.title}
-            loading="lazy"
             onError={() => setImgFailed(true)}
           />
         ) : (
@@ -40,7 +39,7 @@ export default function SpotCard({
         <span className="media-chip">{catLabel}</span>
         {spot.isEditorPick && <span className="pick-chip">추천 스팟</span>}
         {spot.isCustom && <span className="custom-chip">직접 추가</span>}
-      </div>
+      </Link>
 
       <div className="spot-content">
         <div className="spot-location-row">
@@ -49,11 +48,7 @@ export default function SpotCard({
         </div>
 
         <h3 className="spot-title">
-          {spot.isCustom ? (
-            <span>{spot.title}</span>
-          ) : (
-            <Link href={`/spots/${spot.id}`}>{spot.title}</Link>
-          )}
+          <Link href={`/spots/${spot.id}`}>{spot.title}</Link>
         </h3>
 
         <p className="spot-desc">{spot.description}</p>

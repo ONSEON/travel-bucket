@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 
 export default function TravelNotes({ spotId, initialNotes = [] }) {
-  const storageKey = `travel-notes-v1-${spotId}`;
+  const storageKey = `travel-notes-v2-${spotId}`;
   const [notes, setNotes] = useState(() => {
     if (typeof window === 'undefined') return initialNotes;
     const saved = localStorage.getItem(storageKey);

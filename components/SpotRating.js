@@ -1,6 +1,6 @@
 export default function SpotRating({ rating = 0, onChange }) {
   return (
-    <div className="spot-stars" title="여행지 만족도·기대 평점">
+    <div className="spot-stars" title="여행지 평점">
       {[1, 2, 3, 4, 5].map((score) => (
         <button
           key={score}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="sky_jeju" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="55%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    <linearGradient id="sea_jeju" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="350" fill="url(#sky_jeju)"/>
+  <circle cx="770" cy="115" r="54" fill="#fde047" opacity="0.9"/>
+  <circle cx="770" cy="115" r="84" fill="#fef08a" opacity="0.3"/>
+  <!-- Seongsan Ilchulbong tuff cone silhouette -->
+  <path d="M120 350 L240 185 L310 198 L390 175 L470 195 L560 182 L680 350 Z" fill="#14532d"/>
+  <path d="M240 185 L310 198 L390 175 L470 195 L560 182 L505 225 L380 218 L280 228 Z" fill="#166534"/>
+  <path d="M150 350 L265 215 L360 350 Z" fill="#15803d" opacity="0.75"/>
+  <!-- Emerald Ocean -->
+  <rect y="345" width="960" height="195" fill="url(#sea_jeju)"/>
+  <path d="M0 375 Q240 362 480 375 T960 375" stroke="#bae6fd" stroke-width="3" fill="none" opacity="0.6"/>
+  <path d="M0 415 Q240 402 480 415 T960 415" stroke="#99f6e4" stroke-width="2.5" fill="none" opacity="0.5"/>
+  <!-- Canola flowers foreground -->
+  <path d="M0 465 Q300 435 620 480 L960 460 L960 540 L0 540 Z" fill="#eab308"/>
+  <path d="M0 490 Q350 460 720 505 L960 485 L960 540 L0 540 Z" fill="#ca8a04"/>
+</svg>

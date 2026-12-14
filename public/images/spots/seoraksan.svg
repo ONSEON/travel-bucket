@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="sky_seorak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="60%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky_seorak)"/>
+  <!-- Ulsanbawi Granite Ridges -->
+  <polygon points="140,370 230,165 280,230 340,140 400,225 460,130 530,220 600,150 690,235 760,175 840,370" fill="#78716c"/>
+  <polygon points="230,165 265,245 210,370 140,370" fill="#a8a29e"/>
+  <polygon points="460,130 500,240 430,370 375,370" fill="#a8a29e"/>
+  <polygon points="600,150 645,250 585,370 535,370" fill="#a8a29e"/>
+  <!-- Autumn Foliage Hills -->
+  <path d="M0 340 Q260 295 520 345 T960 325 L960 540 L0 540 Z" fill="#ea580c"/>
+  <path d="M0 395 Q340 355 680 410 T960 390 L960 540 L0 540 Z" fill="#b45309"/>
+  <path d="M0 450 Q450 420 960 465 L960 540 L0 540 Z" fill="#7c2d12"/>
+</svg>

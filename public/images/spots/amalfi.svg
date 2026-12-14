@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="sky_amalfi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="45%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="sea_amalfi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="360" fill="url(#sky_amalfi)"/>
+  <circle cx="210" cy="140" r="62" fill="#fef08a" opacity="0.85"/>
+  <!-- Coastal Cliff -->
+  <path d="M360 360 L540 120 L760 80 L960 110 L960 360 Z" fill="#44403c"/>
+  <path d="M430 360 L600 155 L840 125 L960 160 L960 360 Z" fill="#57534e"/>
+  <!-- Pastel Cliffside Houses -->
+  <rect x="570" y="160" width="54" height="42" rx="4" fill="#fed7aa"/>
+  <rect x="635" y="145" width="60" height="48" rx="4" fill="#fecdd3"/>
+  <rect x="705" y="165" width="52" height="40" rx="4" fill="#fef08a"/>
+  <rect x="520" y="210" width="64" height="46" rx="4" fill="#ffffff"/>
+  <rect x="595" y="205" width="58" height="50" rx="4" fill="#fdba74"/>
+  <rect x="665" y="215" width="66" height="44" rx="4" fill="#fda4af"/>
+  <rect x="480" y="262" width="70" height="48" rx="4" fill="#fef9c3"/>
+  <rect x="565" y="260" width="64" height="52" rx="4" fill="#fed7aa"/>
+  <!-- Mediterranean Sea -->
+  <rect y="355" width="960" height="185" fill="url(#sea_amalfi)"/>
+  <path d="M60 410 Q280 398 500 410 T920 410" stroke="#7dd3fc" stroke-width="2.5" fill="none" opacity="0.55"/>
+  <polygon points="180,425 235,425 222,442 190,442" fill="#ffffff"/>
+  <polygon points="205,392 205,423 230,423" fill="#fef08a"/>
+</svg>

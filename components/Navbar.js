@@ -5,7 +5,7 @@ export default function Navbar() {
     <header className="site-header">
       <div className="site-header-inner">
         <Link href="/" className="brand">
-          <span className="brand-icon">🧭</span>
+          <span className="brand-badge">TRAVEL</span>
           <span>마이 트래블 아카이브</span>
         </Link>
         <nav className="site-nav">

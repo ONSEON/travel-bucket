@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="sky_ice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.1"/>
+      <stop offset="35%" stop-color="#34d399" stop-opacity="0.8"/>
+      <stop offset="70%" stop-color="#2dd4bf" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky_ice)"/>
+  <!-- Northern Lights Aurora -->
+  <path d="M0 190 Q240 80 480 175 T960 120 L960 250 Q720 290 480 230 T0 265 Z" fill="url(#aurora)"/>
+  <path d="M40 140 Q320 45 580 135 T960 95" stroke="#6ee7b7" stroke-width="5" fill="none" opacity="0.7"/>
+  <!-- Stars -->
+  <circle cx="140" cy="65" r="2.5" fill="#ffffff"/>
+  <circle cx="320" cy="48" r="2" fill="#ffffff"/>
+  <circle cx="680" cy="58" r="2.5" fill="#ffffff"/>
+  <circle cx="840" cy="82" r="2" fill="#ffffff"/>
+  <!-- Snowy Mountain & Glacial Lagoon -->
+  <polygon points="120,390 360,235 580,390" fill="#1e293b"/>
+  <polygon points="440,390 690,220 920,390" fill="#334155"/>
+  <rect y="390" width="960" height="150" fill="#090d16"/>
+  <path d="M180 430 Q460 415 760 435" stroke="#34d399" stroke-width="4" fill="none" opacity="0.45"/>
+</svg>

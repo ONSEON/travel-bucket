@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="sky_swiss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="65%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky_swiss)"/>
+  <!-- Alps Snow Peaks -->
+  <polygon points="80,380 310,115 530,380" fill="#e2e8f0"/>
+  <polygon points="310,115 395,215 340,235 305,205 265,240 230,210" fill="#ffffff"/>
+  <polygon points="370,380 610,90 860,380" fill="#cbd5e1"/>
+  <polygon points="610,90 715,210 650,235 605,195 555,240 505,205" fill="#ffffff"/>
+  <!-- Alpine Green Valley -->
+  <path d="M0 355 Q320 315 640 365 T960 340 L960 540 L0 540 Z" fill="#15803d"/>
+  <path d="M0 410 Q420 375 960 430 L960 540 L0 540 Z" fill="#166534"/>
+  <!-- Swiss Chalet -->
+  <rect x="260" y="385" width="76" height="44" fill="#78350f"/>
+  <polygon points="248,387 298,355 348,387" fill="#451a03"/>
+  <rect x="288" y="402" width="18" height="27" fill="#fef08a"/>
+</svg>

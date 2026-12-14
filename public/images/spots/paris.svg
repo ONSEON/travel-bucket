@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="sky_paris" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="55%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky_paris)"/>
+  <!-- Eiffel Tower -->
+  <path d="M480 75 L465 215 L425 350 L365 450 L415 450 L455 365 L505 365 L545 450 L595 450 L535 350 L495 215 Z" fill="#1c1917"/>
+  <rect x="442" y="255" width="76" height="12" fill="#fbbf24"/>
+  <rect x="415" y="345" width="130" height="14" fill="#fbbf24"/>
+  <line x1="480" y1="45" x2="480" y2="80" stroke="#fef08a" stroke-width="4"/>
+  <!-- Sparkles -->
+  <circle cx="465" cy="180" r="3" fill="#fef08a"/>
+  <circle cx="502" cy="220" r="3" fill="#fef08a"/>
+  <circle cx="445" cy="305" r="3" fill="#fef08a"/>
+  <circle cx="515" cy="315" r="3" fill="#fef08a"/>
+  <!-- Seine River -->
+  <rect y="450" width="960" height="90" fill="#0f172a"/>
+  <line x1="360" y1="485" x2="600" y2="485" stroke="#fbbf24" stroke-width="3" opacity="0.55"/>
+</svg>

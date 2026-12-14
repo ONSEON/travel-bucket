@@ -25,10 +25,22 @@ export default function SpotForm({ onAddSpot }) {
 
     const reader = new FileReader();
     reader.onload = () => {
-      if (typeof reader.result === 'string') {
-        setUploadedPreview(reader.result);
+      if (typeof reader.result !== 'string') return;
+      // Resize image via canvas so localStorage stays fast and reliable across detail page navigation
+      const img = new Image();
+      img.onload = () => {
+        const maxWidth = 960;
+        const scale = img.width > maxWidth ? maxWidth / img.width : 1;
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.round(img.width * scale);
+        canvas.height = Math.round(img.height * scale);
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+        const compressed = canvas.toDataURL('image/jpeg', 0.82);
+        setUploadedPreview(compressed);
         setImageUrl('');
-      }
+      };
+      img.src = reader.result;
     };
     reader.readAsDataURL(file);
   }
@@ -66,15 +78,15 @@ export default function SpotForm({ onAddSpot }) {
     <div className="form-drawer">
       <div className="form-drawer-head">
         <div>
-          <span className="drawer-title">새로운 여행지나 버킷리스트 스팟이 있나요?</span>
-          <span className="drawer-sub">사진 파일 업로드 또는 이미지 주소를 넣어 나만의 여행 카드를 만들어 보세요.</span>
+          <span className="drawer-title">✈️ 새로운 여행지 버킷리스트 추가</span>
+          <span className="drawer-sub">내 사진 파일 업로드 또는 이미지 URL을 넣어 나만의 여행 카드를 만들어 보세요.</span>
         </div>
         <button
           type="button"
           className="toggle-form-btn"
           onClick={() => setIsOpen((prev) => !prev)}
         >
-          {isOpen ? '닫기' : '+ 새 여행지 추가'}
+          {isOpen ? '✕ 닫기' : '+ 새 여행지 추가'}
         </button>
       </div>
 
@@ -162,7 +174,7 @@ export default function SpotForm({ onAddSpot }) {
             <input
               type="text"
               className="field-input"
-              placeholder="이곳에서 하고 싶은 것 · 한줄 메모"
+              placeholder="이곳에서 하고 싶은 것 · 여행 한줄 메모"
               value={description}
               onChange={(e) => setDescription(e.target.value)}
             />

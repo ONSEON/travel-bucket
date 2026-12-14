@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="sky_busan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="60%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="360" fill="url(#sky_busan)"/>
+  <circle cx="790" cy="95" r="26" fill="#fef9c3" opacity="0.9"/>
+  <!-- City Skyline -->
+  <rect x="70" y="210" width="55" height="150" fill="#1e293b"/>
+  <rect x="135" y="170" width="65" height="190" fill="#0f172a"/>
+  <rect x="210" y="230" width="50" height="130" fill="#1e293b"/>
+  <rect x="730" y="185" width="60" height="175" fill="#0f172a"/>
+  <rect x="800" y="220" width="75" height="140" fill="#1e293b"/>
+  <!-- Gwangan Diamond Bridge -->
+  <rect x="275" y="205" width="14" height="155" fill="#38bdf8"/>
+  <rect x="655" y="205" width="14" height="155" fill="#38bdf8"/>
+  <path d="M120 315 Q282 220 282 210 Q472 325 662 210 Q662 220 840 315" stroke="#38bdf8" stroke-width="5" fill="none"/>
+  <line x1="80" y1="318" x2="880" y2="318" stroke="#7dd3fc" stroke-width="6"/>
+  <!-- Night Sea Reflections -->
+  <rect y="360" width="960" height="180" fill="#0f172a"/>
+  <line x1="250" y1="395" x2="690" y2="395" stroke="#38bdf8" stroke-width="3" opacity="0.5"/>
+  <line x1="310" y1="430" x2="640" y2="430" stroke="#818cf8" stroke-width="2.5" opacity="0.45"/>
+</svg>

@@ -5,12 +5,13 @@ export default function Navbar() {
     <header className="site-header">
       <div className="site-header-inner">
         <Link href="/" className="brand">
-          <span className="brand-badge">TRAVEL</span>
-          <span>마이 트래블 아카이브</span>
+          <span className="brand-title">나만의 여행버킷</span>
+          <span className="brand-divider">/</span>
+          <span className="brand-sub">TRAVEL ARCHIVE</span>
         </Link>
         <nav className="site-nav">
-          <Link href="/">버킷리스트</Link>
-          <Link href="/about">아카이브 소개</Link>
+          <Link href="/" className="nav-link">ARCHIVE</Link>
+          <Link href="/about" className="nav-link">ABOUT</Link>
         </nav>
       </div>
     </header>
